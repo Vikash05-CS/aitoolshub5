@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Your AI Tool | AI Tools Hub</title>
+  <meta name="description" content="Submit your AI tool to be featured in the AI Tools Hub directory. Reach millions of users looking for AI solutions.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav class="navbar"><div class="container"><a href="index.html" class="nav-logo"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="url(#g1)"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-size="18">🤖</text><defs><linearGradient id="g1" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs></svg><span>AI Tools Hub</span></a><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="directory.html">Directory</a></li><li><a href="categories.html">Categories</a></li><li><a href="submit.html" class="active">Submit</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">About</a></li></ul><div class="nav-actions"><button class="theme-toggle" onclick="toggleTheme()">☀️</button><button class="nav-login-btn" onclick="openLogin()">Login</button><button class="mobile-toggle" onclick="toggleMobileNav()">☰</button></div></div></nav>
+<div class="login-modal" id="loginModal"><div class="login-modal-content"><h3 style="margin-bottom:20px">Welcome Back</h3><div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="you@example.com"></div><div class="form-group"><label class="form-label">Password</label><input type="password" class="form-input" placeholder="••••••••"></div><button class="btn btn-primary" style="width:100%;justify-content:center">Log In</button></div></div>
+
+<div class="page-header"><div class="container"><span class="section-label">➕ Submit</span><h1>Submit Your AI Tool</h1><p>Get your tool listed in the #1 AI tools directory and reach millions of users</p></div></div>
+
+<section class="section" style="padding-top:20px"><div class="container" style="max-width:700px">
+  <div style="background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:40px;">
+    <form id="submitToolForm">
+      <div class="form-group"><label class="form-label">Tool Name *</label><input type="text" class="form-input" placeholder="e.g., SuperAI Writer" required></div>
+      <div class="form-group"><label class="form-label">Website URL *</label><input type="url" class="form-input" placeholder="https://yourtool.com" required></div>
+      <div class="form-group"><label class="form-label">Category *</label>
+        <select class="form-select" required>
+          <option value="">Select category</option><option>Text AI</option><option>Image Gen</option><option>Code</option><option>Video</option><option>Audio</option><option>Productivity</option><option>Business</option>
+        </select>
+      </div>
+      <div class="form-group"><label class="form-label">Short Description *</label><textarea class="form-textarea" placeholder="Describe your tool in 1-2 sentences..." required></textarea></div>
+      <div class="form-group"><label class="form-label">Pricing</label>
+        <select class="form-select"><option>Free</option><option>Freemium</option><option>Paid</option></select>
+      </div>
+      <div class="form-group"><label class="form-label">Price (if applicable)</label><input type="text" class="form-input" placeholder="e.g., $10/mo"></div>
+      <div class="form-group"><label class="form-label">Screenshot Upload</label><input type="file" class="form-input" accept="image/*" style="padding:10px"></div>
+      <div class="form-group"><label class="form-label">Your Email *</label><input type="email" class="form-input" placeholder="contact@yourtool.com" required></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">🚀 Submit Tool for Review</button>
+    </form>
+    <div id="submitToast" style="display:none;margin-top:20px;padding:16px;background:rgba(0,255,136,0.1);border:1px solid var(--neon-green);border-radius:var(--radius-md);color:var(--neon-green);text-align:center;transition:opacity 0.4s">
+      ✅ Tool submitted successfully! We'll review it within 48 hours.
+    </div>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 AI Tools Hub.</p><p>Powered by <strong style="background:var(--gradient-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent">AI Tools Hub</strong> 🤖</p></div></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

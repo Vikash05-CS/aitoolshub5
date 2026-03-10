@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tool Categories | Browse by Type - AI Tools Hub</title>
+  <meta name="description" content="Explore AI tools organized by category: Text AI, Image Generation, Code, Video, Audio, Productivity, and Business.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav class="navbar"><div class="container"><a href="index.html" class="nav-logo"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="url(#g1)"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-size="18">🤖</text><defs><linearGradient id="g1" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs></svg><span>AI Tools Hub</span></a><ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="directory.html">Directory</a></li><li><a href="categories.html" class="active">Categories</a></li><li><a href="submit.html">Submit</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">About</a></li></ul><div class="nav-actions"><button class="nav-search-btn" onclick="openSearch()">🔍</button><button class="theme-toggle" onclick="toggleTheme()">☀️</button><button class="nav-login-btn" onclick="openLogin()">Login</button><button class="mobile-toggle" onclick="toggleMobileNav()">☰</button></div></div></nav>
+<div class="search-modal" id="searchModal"><div class="search-modal-content"><input type="text" class="search-input-lg" id="globalSearchInput" placeholder="Search AI tools..." oninput="globalSearch(event)" autocomplete="off"><div id="searchResults" style="margin-top:16px"></div></div></div>
+<div class="login-modal" id="loginModal"><div class="login-modal-content"><h3 style="margin-bottom:20px">Welcome Back</h3><div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="you@example.com"></div><div class="form-group"><label class="form-label">Password</label><input type="password" class="form-input" placeholder="••••••••"></div><button class="btn btn-primary" style="width:100%;justify-content:center">Log In</button></div></div>
+
+<div class="page-header"><div class="container"><span class="section-label">📁 Categories</span><h1>Browse by Category</h1><p>Explore AI tools organized by what they do best</p></div></div>
+
+<section class="section" style="padding-top:20px"><div class="container">
+  <div class="category-grid" id="categoriesGrid"></div>
+  <div style="margin-top:60px">
+    <h2 id="categoryTitle" style="font-size:1.8rem;margin-bottom:24px"></h2>
+    <div id="categoryTools"></div>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2026 AI Tools Hub.</p><p>Powered by <strong style="background:var(--gradient-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent">AI Tools Hub</strong> 🤖</p></div></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

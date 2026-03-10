@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools Hub | Best AI Tools Directory 2026</title>
+  <meta name="description" content="Discover 100+ curated AI tools for productivity, creativity, coding, design and more. Compare ratings, pricing, and features of the best AI tools in 2026.">
+  <meta name="keywords" content="AI tools, artificial intelligence, ChatGPT, Midjourney, AI directory, best AI tools 2026">
+  <meta property="og:title" content="AI Tools Hub | Best AI Tools Directory 2026">
+  <meta property="og:description" content="The ultimate directory for discovering and comparing the best AI tools.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"AI Tools Hub","url":"https://aitoolshub.com","description":"The ultimate directory for discovering and comparing the best AI tools in 2026.","potentialAction":{"@type":"SearchAction","target":"https://aitoolshub.com/directory?q={search_term_string}","query-input":"required name=search_term_string"}}
+  </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="url(#g1)"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-size="18">🤖</text><defs><linearGradient id="g1" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs></svg>
+      <span>AI Tools Hub</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="directory.html">Directory</a></li>
+      <li><a href="categories.html">Categories</a></li>
+      <li><a href="submit.html">Submit</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-search-btn" onclick="openSearch()" title="Search">🔍</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">☀️</button>
+      <button class="nav-login-btn" onclick="openLogin()">Login</button>
+      <button class="mobile-toggle" onclick="toggleMobileNav()">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- SEARCH MODAL -->
+<div class="search-modal" id="searchModal">
+  <div class="search-modal-content">
+    <input type="text" class="search-input-lg" id="globalSearchInput" placeholder="Search AI tools..." oninput="globalSearch(event)" autocomplete="off">
+    <div id="searchResults" style="margin-top:16px"></div>
+    <p style="text-align:center;margin-top:16px;color:var(--text-muted);font-size:0.85rem">Press ESC to close</p>
+  </div>
+</div>
+
+<!-- LOGIN MODAL -->
+<div class="login-modal" id="loginModal">
+  <div class="login-modal-content">
+    <h3 style="margin-bottom:20px;font-size:1.4rem">Welcome Back</h3>
+    <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="you@example.com"></div>
+    <div class="form-group"><label class="form-label">Password</label><input type="password" class="form-input" placeholder="••••••••"></div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;margin-bottom:12px">Log In</button>
+    <p style="text-align:center;color:var(--text-muted);font-size:0.85rem">Don't have an account? <a href="#">Sign up</a></p>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="section-label">🚀 The #1 AI Directory for 2026</span>
+    <h1>Discover 100+ AI Tools to<br><span class="gradient-text">Supercharge Your Workflow</span></h1>
+    <p>Curated directory of AI for productivity, creativity, coding, design &amp; more. Compare ratings, pricing, and features — all in one place.</p>
+    <div class="hero-buttons">
+      <a href="directory.html" class="btn btn-primary">🔍 Browse Tools</a>
+      <a href="submit.html" class="btn btn-secondary">➕ Submit Your Tool</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="container">
+  <div class="stats-bar fade-in">
+    <div class="stat-item"><div class="stat-number">100+</div><div class="stat-label">AI Tools Curated</div></div>
+    <div class="stat-item"><div class="stat-number">7</div><div class="stat-label">Categories</div></div>
+    <div class="stat-item"><div class="stat-number">50M+</div><div class="stat-label">Combined Users</div></div>
+    <div class="stat-item"><div class="stat-number">4.5★</div><div class="stat-label">Avg Rating</div></div>
+  </div>
+</div>
+
+<!-- FEATURED CAROUSEL -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-label">⭐ Spotlight</span>
+      <h2>Featured AI Tools</h2>
+      <p>Hand-picked tools that are leading the AI revolution in 2026</p>
+    </div>
+    <div class="carousel-container">
+      <div class="carousel-track" id="carouselTrack"></div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn" onclick="moveCarousel(-1)">←</button>
+      <button class="carousel-btn" onclick="moveCarousel(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS GRID -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-label">🔥 Popular</span>
+      <h2>Top AI Tools</h2>
+      <p>Explore the most loved AI tools across categories</p>
+    </div>
+    <div class="filter-bar home-filter fade-in">
+      <button class="filter-btn active" onclick="filterHomeTools('All')">All</button>
+      <button class="filter-btn" onclick="filterHomeTools('Text AI')">💬 Text AI</button>
+      <button class="filter-btn" onclick="filterHomeTools('Image Gen')">🎨 Image Gen</button>
+      <button class="filter-btn" onclick="filterHomeTools('Code')">⌨️ Code</button>
+      <button class="filter-btn" onclick="filterHomeTools('Video')">🎬 Video</button>
+      <button class="filter-btn" onclick="filterHomeTools('Audio')">🎵 Audio</button>
+      <button class="filter-btn" onclick="filterHomeTools('Productivity')">📝 Productivity</button>
+      <button class="filter-btn" onclick="filterHomeTools('Business')">📊 Business</button>
+    </div>
+    <div class="tools-grid" id="toolsGrid"></div>
+    <div style="text-align:center;margin-top:40px" class="fade-in">
+      <a href="directory.html" class="btn btn-secondary">View All 50+ Tools →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-label">💬 Testimonials</span>
+      <h2>What Users Are Saying</h2>
+      <p>Join thousands who found their perfect AI toolkit</p>
+    </div>
+    <div class="testimonials-slider fade-in" id="testimonialSlider"></div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section">
+  <div class="container">
+    <div class="newsletter-section fade-in">
+      <span class="section-label">📬 Stay Updated</span>
+      <h2 style="margin-top:12px">Get Weekly AI Tool Picks</h2>
+      <p style="color:var(--text-secondary);margin-top:8px">Join 25,000+ subscribers getting the best new AI tools in their inbox.</p>
+      <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:8px">
+          <svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="url(#g2)"/><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" font-size="18">🤖</text><defs><linearGradient id="g2" x1="0" y1="0" x2="36" y2="36"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs></svg>
+          <span>AI Tools Hub</span>
+        </a>
+        <p>The ultimate directory for discovering and comparing the best AI tools in 2026.</p>
+        <div class="footer-social">
+          <a href="#" title="Twitter/X">𝕏</a>
+          <a href="#" title="Discord">🎮</a>
+          <a href="#" title="GitHub">⌨</a>
+          <a href="#" title="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="submit.html">Submit Tool</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="categories.html">Text AI</a></li>
+          <li><a href="categories.html">Image Gen</a></li>
+          <li><a href="categories.html">Code</a></li>
+          <li><a href="categories.html">Video & Audio</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AI Tools Hub. All rights reserved.</p>
+      <p>Powered by <strong style="background:var(--gradient-1);-webkit-background-clip:text;-webkit-text-fill-color:transparent">AI Tools Hub</strong> 🤖</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
